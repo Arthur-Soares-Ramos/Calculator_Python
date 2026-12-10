@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<main class="calc" aria-label="Calculadora">
+  <div class="top"><h1>Calculadora do Thurzin XD</h1></div>
+  <div class="display" aria-live="polite">
+    <div class="expr" id="expr"></div>
+    <div class="value" id="value">0</div>
+  </div>
+  <div class="keys">
+    <button class="op" data-act="percent">%</button>
+    <button class="op" data-act="ce">CE</button>
+    <button class="op" data-act="c">C</button>
+    <button class="op" data-act="back" aria-label="Apagar">⌫</button>
+
+    <button class="op" data-op="^" aria-label="x elevado a y">x<sup>y</sup></button>
+    <button class="op" data-act="square" aria-label="x ao quadrado">x<sup>2</sup></button>
+    <button class="op" data-act="sqrt" aria-label="raiz quadrada">²√x</button>
+    <button class="op" data-op="/" aria-label="dividir">÷</button>
+
+    <button class="num" data-d="7">7</button>
+    <button class="num" data-d="8">8</button>
+    <button class="num" data-d="9">9</button>
+    <button class="op" data-op="*" aria-label="multiplicar">×</button>
+
+    <button class="num" data-d="4">4</button>
+    <button class="num" data-d="5">5</button>
+    <button class="num" data-d="6">6</button>
+    <button class="op" data-op="-" aria-label="subtrair">−</button>
+
+    <button class="num" data-d="1">1</button>
+    <button class="num" data-d="2">2</button>
+    <button class="num" data-d="3">3</button>
+    <button class="op" data-op="+" aria-label="somar">+</button>
+
+    <button class="op" data-act="neg">+/−</button>
+    <button class="num" data-d="0">0</button>
+    <button class="num" data-act="dot" aria-label="vírgula">,</button>
+    <button class="equals" data-act="eq" aria-label="igual">=</button>
+  </div>
+</main>
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

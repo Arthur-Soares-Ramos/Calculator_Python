@@ -1,0 +1,68 @@
+:root {
+  box-sizing: border-box;
+  color-scheme: dark;
+  --page: #1b1b1b;
+  --panel: #202020;
+  --key: #323232;
+  --key-hover: #3b3b3b;
+  --key-active: #2a2a2a;
+  --num: #5eb0ff;
+  --op: #ffffff;
+  --text: #ffffff;
+  --muted: #a0a0a0;
+  --equals-bg: #cfcfcf;
+  --equals-hover: #dcdcdc;
+  --equals-text: #1b1b1b;
+  --border: #ffffff;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; }
+body {
+  background: var(--page);
+  color: var(--text);
+  font-family: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 16px;
+}
+.calc {
+  width: 100%;
+  max-width: 360px;
+  background: var(--panel);
+  border-radius: 10px;
+  padding: 14px 8px 8px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.35);
+}
+.top { display: flex; align-items: center; padding: 0 10px 10px; }
+.top h1 { font-size: 20px; font-weight: 600; margin: 0; }
+.display {
+  margin: 0 4px;
+  padding: 8px 14px 6px;
+  min-height: 112px;
+  border: 2px solid var(--border);
+  border-radius: 6px;
+  background: var(--panel);
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  overflow: hidden;
+}
+.expr { min-height: 20px; font-size: 14px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.value { font-size: 52px; font-weight: 600; line-height: 1.15; white-space: nowrap; }
+.keys { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3px; padding: 0 4px 4px; }
+.keys button {
+  height: 62px; border: 0; border-radius: 5px; background: var(--key);
+  font: inherit; font-size: 20px; cursor: pointer; transition: background .08s, transform .08s;
+}
+.keys button:hover { background: var(--key-hover); }
+.keys button:active { background: var(--key-active); transform: scale(.97); }
+.keys button:focus-visible, .mem button:focus-visible { outline: 2px solid var(--num); outline-offset: 2px; }
+.num { color: var(--num); font-size: 24px !important; font-weight: 600; }
+.op { color: var(--op); }
+.equals { background: var(--equals-bg) !important; color: var(--equals-text); font-size: 26px !important; }
+.equals:hover { background: var(--equals-hover) !important; }
+sup { font-size: .65em; }
+@media (prefers-reduced-motion: reduce) { .keys button { transition: none; } }
