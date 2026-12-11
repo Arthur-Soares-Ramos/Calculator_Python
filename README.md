@@ -1,14 +1,11 @@
-Comandos para rodar
-   pip install -r requirements.txt              #instala o Flask, que utilizei para integrar o Python com o Front
-   python python/app.py                         #inicia o servidor
-   Abra no navegador: `http://127.0.0.1:5000`   #abra para rodar
-
-
-
-
 # Calculadora Python + Front-end
 
 Calculadora com visual inspirado na calculadora do Windows. Toda a parte de cálculo é feita em **Python (Flask)**. O HTML, CSS e JavaScript só cuidam da tela e enviam as contas para o Python.
+
+# Comandos para rodar
+   pip install -r requirements.txt              #instala o Flask, utilizado para integrar o Python com o Front
+   python python/app.py                         #inicia o servidor python
+   Abra no navegador: `http://127.0.0.1:5000`   #abra no navegador para rodar
 
 ## Funcionalidades
 
@@ -25,16 +22,16 @@ Os nomes das pastas precisam ser exatamente estes:
 
 ```
 calculadora_python/
-├── app.py              # servidor Flask (liga o Python à página)
-├── calculos.py         # funções de cálculo
 ├── requirements.txt    # dependências
 ├── README.md
-├── index.html      # página
+├── python/
+├── ├── app.py          # servidor Flask (liga o Python à página)
+├── └── calculos.py     # funções de cálculo
 └── front/
     ├── style.css       # visual
-    └── script.js       # interface (chama o Python)
+    ├── script.js       # interface (chama o Python)
+    └── index.html      # página
 ```
-
 ## Como rodar no computador
 
 1. Instale o [Python](https://www.python.org/downloads/) (3.9 ou mais novo).
