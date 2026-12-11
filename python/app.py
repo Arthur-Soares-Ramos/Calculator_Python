@@ -24,7 +24,7 @@ BINARIAS = {
     "porcentagem": calculos.porcentagem,
 }
 
-# operações com um número
+
 UNARIAS = {
     "quadrado": calculos.quadrado,
     "raiz": calculos.raiz_quadrada,

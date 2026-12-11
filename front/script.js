@@ -74,7 +74,7 @@
   function ce() { err = false; cur = "0"; fresh = false; render(); }
   function clearAll() { err = false; cur = "0"; prev = null; op = null; fresh = false; expr = ""; render(); }
 
-  // ---------- operações (cálculo feito no Python) ----------
+  //operações (cálculo feito no Python)
   async function operator(o) {
     resetErr();
     if (op && !fresh) {
